@@ -1,0 +1,91 @@
+{
+  "_aciklama": "ylmzsrht AI Bridge varsayılan model/effort profilleri. İlk kurulumda `ylmzsrht-bridge discover` çalıştırıldığında yerel CLI yolları ve mevcut Gemini modelleri otomatik güncellenir.",
+  "claude_cli_path": null,
+  "agy_cli_path": null,
+  "default_profile": "dengeli",
+  "default_runner": "manual",
+  "poll_interval_sec": 2,
+  "signature_stable_sec": 2,
+  "gemini_exit_grace_sec": 5,
+  "gemini_timeout_sec": 600,
+  "claude_timeout_sec": 1200,
+  "test_command": null,
+  "claude": {
+    "allowed_models": [
+      "opus",
+      "sonnet",
+      "haiku",
+      "claude-opus-*",
+      "claude-sonnet-*",
+      "claude-haiku-*"
+    ],
+    "paid_credit_models": [
+      "fable",
+      "fable*",
+      "claude-fable-*"
+    ],
+    "no_effort_models": [
+      "haiku",
+      "claude-haiku-*"
+    ],
+    "max_budget_usd": {
+      "plan": 2.0,
+      "level1": 0.15,
+      "level2": 0.4,
+      "level3": 0.8
+    }
+  },
+  "gemini": {
+    "supports_effort": true,
+    "effort_in_slug": true,
+    "no_effort_models": [],
+    "known_models": [],
+    "extra_args": [],
+    "slug_source": "varsayilan — agy kurulunca `discover` calistir"
+  },
+  "profiles": {
+    "ekonomik": {
+      "claude_plan": {
+        "model": "sonnet",
+        "effort": "medium"
+      },
+      "claude_review": {
+        "model": "sonnet",
+        "effort": "low"
+      },
+      "gemini": {
+        "model": "gemini-4-neon-medium",
+        "effort": "medium"
+      }
+    },
+    "dengeli": {
+      "claude_plan": {
+        "model": "opus",
+        "effort": "medium"
+      },
+      "claude_review": {
+        "model": "sonnet",
+        "effort": "medium"
+      },
+      "gemini": {
+        "model": "gemini-4-neon-high",
+        "effort": "high"
+      }
+    },
+    "agir": {
+      "claude_plan": {
+        "model": "opus",
+        "effort": "high"
+      },
+      "claude_review": {
+        "model": "sonnet",
+        "effort": "high"
+      },
+      "gemini": {
+        "model": "gemini-4-neon-xhigh",
+        "effort": "xhigh"
+      }
+    }
+  },
+  "discovered": null
+}

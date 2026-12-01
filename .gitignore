@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.bridge/
+logs/
+tmp/
+backup_*/
+models.json
+*.log
+.env
+.env.*
